@@ -1,6 +1,6 @@
 cask "anyps5" do
-  version "0.2.43"
-  sha256 "e068b4cf70c5630c592b5d9fec897bd076083ff502e27d1ab23f00ee39593064"
+  version "0.2.44"
+  sha256 "a1cec79fb9691a6a8f20e3755742625fdccbe410d3407109d5a6634b7067741a"
 
   url "https://github.com/AnyTogether/AnyPS5-ARM/releases/download/v#{version}-arm/AnyPS5-macOS.zip"
   name "AnyPS5"
